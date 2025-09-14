@@ -16,13 +16,14 @@ export const PROJECTS: Project[] = [
   {
     slug: "nba-predictor",
     title: "NBA Game Outcome Predictor",
-    blurb: "Binary classifier predicting home-team win. Baseline vs. fancy model.",
+    blurb:
+      "Binary classifier predicting NBA home-team wins. Includes baseline and advanced models with scikit-learn.",
     tags: ["ai", "ml", "sports"],
     tech: ["Python", "scikit-learn", "pandas"],
-    repo: "https://github.com/yourusername/nba-predictor",
-    demo: "https://your-demo-link.com",
-    iframe: "https://your-demo-link.com",
-    image: "/og.png",
+    repo: "https://github.com/edenmese/nba-outcome-prediction",
+    demo: "https://your-demo-link.com",                // ← optional live demo link
+    iframe: "https://your-demo-link.com",              // ← optional embedded demo
+    image: "/og.png",                                  // make sure this file exists in /public
     updatedAt: "2025-09-09",
   },
 ];
