@@ -1,0 +1,46 @@
+@import "tailwindcss";
+
+/* ====== THEME TOKENS (edit these hex codes anytime) ====== */
+@theme {
+  /* Body */
+  --color-body-bg: #f6fcf8;
+  --color-body-fg: #0a0a0a;
+
+  /* Accent (headings, highlights) */
+  --color-accent: #0a0a0a;
+
+  /* Border color for cards, dividers, etc. */
+  --color-border: #a3c9a8;
+
+  /* Navbar (optional; already using your greens) */
+  --color-nav-bg: #f6fcf8;
+  --color-nav-fg: #0a0a0a;
+
+    /* Links / buttons */
+  --color-link: #1d4ed8; /* blue-ish for example */
+}
+
+/* Dark overrides */
+.dark {
+  --color-body-bg: #0a0a0a;
+  --color-body-fg: #a6f0bd;
+
+  --color-accent: #7fffb2;
+  --color-border: #27553a;
+ /*27553a 518c5d*/
+  --color-nav-bg: #0a0a0a;
+  --color-nav-fg: #a6f0bd;
+
+ --color-link: #60a5fa; /* light blue-ish */
+
+}
+
+/* ====== GLOBAL ====== */
+html { scroll-behavior: smooth; }
+
+body {
+  background: var(--color-body-bg);
+  color: var(--color-body-fg);
+  min-height: 100dvh;
+  transition: background-color .2s linear, color .2s linear;
+}
